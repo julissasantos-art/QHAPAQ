@@ -1,0 +1,23 @@
+# Qhapaq Travel — paquete integrado corregido
+
+## Qué incluye
+- La aplicación de tu amiga como base: notebook Voilà, lógica, persistencia JSON y estructuras de datos.
+- Se conserva la página de inicio y sus carruseles, navegación, catálogo, reservas, lista de espera y paneles.
+- Se mantienen los dos cambios de interfaz solicitados: login más amplio y detalle de destino más completo.
+- `Original_Amiga_Sin_Modificar/` contiene una copia intacta del notebook original.
+
+## Cómo iniciar en Windows
+1. Extrae el ZIP completo en una carpeta normal.
+2. Haz doble clic en `INICIAR_QHAPAQ.bat`.
+3. La primera ejecución instala Voilà, ipywidgets e ipykernel si hacen falta.
+4. El iniciador elige un puerto libre y abre la dirección correcta automáticamente.
+5. Mantén abierta la ventana negra mientras uses la aplicación.
+
+## ¿Por qué no hay index.html?
+Este proyecto está construido como una aplicación Python con Jupyter Widgets y Voilà. La interfaz (incluido el inicio y los detalles) se genera desde `QHAPAQ_TRAVEL_INTEGRADO.ipynb`; por eso no necesita `index.html` ni archivos HTML separados. Voilà sirve esa interfaz como página web.
+
+## Datos
+`qhapaq_datos.json` es el archivo activo de datos. Se conservan también los archivos de respaldo y el JSON dañado que venían en el paquete; no los borres. Antes de probar altas, reservas o cambios, haz una copia de `qhapaq_datos.json`.
+
+## Nota de verificación
+Se corrigió la ubicación del cierre `</style>` para que las reglas responsive no se impriman como texto. También se fuerza la visibilidad inicial de la primera diapositiva del carrusel. El notebook se valida estáticamente; la comprobación final de imágenes externas depende de la conexión a internet del equipo donde se ejecute.

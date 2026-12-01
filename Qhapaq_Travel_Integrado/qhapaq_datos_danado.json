@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "usuarios": [
+    {
+      "usuario": "admin",
+      "nombre": "Administración Qhapaq",
+      "rol": "Administrador",
+      "password_hash": "pbkdf2_sha256$200000$a483bcc9482d36e0766dc1a840bdc3fa$080bf4f7c1b1fdcf8fa3851157cbf8d0bfa73aa8537aa422ba31cbfdcc9fddf0",
+      "activo": true
+    },
+    {
+      "usuario": "agente",
+      "nombre": "Agente de ventas",
+      "rol": "Agente de ventas",
+      "password_hash": "pbkdf2_sha256$200000$e8ba5736d9f3ae32b894bd552cbfa762$f5bd356dbc52418f57cc8b78c14e5d096ca91d42bc6ab98ad323cdf2c2844e1c",
+      "activo": true
+    }
+  ],
+  "clientes": [],
+  "destinos": [
+    {
+      "id": "DST-001",
+      "nombre": "Machu Picchu Explorer",
+      "ubicacion": "Cusco, Perú",
+      "categoria": "Arqueológico",
+      "precio": 1250.0,
+      "cupos": 8,
+      "imagen": "https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Explora la ciudadela inca entre montañas y nubes.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Cusco",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Explora la ciudadela inca entre montañas y nubes."
+      ]
+    },
+    {
+      "id": "DST-002",
+      "nombre": "Amazonas Profundo",
+      "ubicacion": "Iquitos, Perú",
+      "categoria": "Naturaleza",
+      "precio": 890.0,
+      "cupos": 3,
+      "imagen": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Navega por ríos amazónicos y descubre su biodiversidad.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Amazon?a",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Navega por ríos amazónicos y descubre su biodiversidad."
+      ]
+    },
+    {
+      "id": "DST-003",
+      "nombre": "Colca Canyon Trek",
+      "ubicacion": "Arequipa, Perú",
+      "categoria": "Aventura",
+      "precio": 650.0,
+      "cupos": 0,
+      "imagen": "https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Miradores, pueblos tradicionales y el vuelo del cóndor.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Arequipa",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Miradores, pueblos tradicionales y el vuelo del cóndor."
+      ]
+    },
+    {
+      "id": "DST-004",
+      "nombre": "Montaña de 7 Colores",
+      "ubicacion": "Cusco, Perú",
+      "categoria": "Aventura",
+      "precio": 420.0,
+      "cupos": 9,
+      "imagen": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Una caminata de altura hacia uno de los paisajes más singulares del país.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Cusco",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Una caminata de altura hacia uno de los paisajes más singulares del país."
+      ]
+    },
+    {
+      "id": "DST-005",
+      "nombre": "Lago Titicaca",
+      "ubicacion": "Puno, Perú",
+      "categoria": "Naturaleza",
+      "precio": 560.0,
+      "cupos": 7,
+      "imagen": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Conoce las islas del lago navegable más alto del mundo.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Puno",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Conoce las islas del lago navegable más alto del mundo."
+      ]
+    },
+    {
+      "id": "DST-006",
+      "nombre": "Centro Histórico de Lima",
+      "ubicacion": "Lima, Perú",
+      "categoria": "Cultural",
+      "precio": 180.0,
+      "cupos": 15,
+      "imagen": "https://images.unsplash.com/photo-1531968455001-5c5272a41129?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Arquitectura, plazas y sabores de la capital peruana.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Lima",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Arquitectura, plazas y sabores de la capital peruana."
+      ]
+    },
+    {
+      "id": "DST-007",
+      "nombre": "Líneas de Nazca",
+      "ubicacion": "Ica, Perú",
+      "categoria": "Arqueológico",
+      "precio": 740.0,
+      "cupos": 4,
+      "imagen": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Descubre los geoglifos que siguen despertando preguntas.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Ica",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Descubre los geoglifos que siguen despertando preguntas."
+      ]
+    },
+    {
+      "id": "DST-008",
+      "nombre": "Paracas y Huacachina",
+      "ubicacion": "Ica, Perú",
+      "categoria": "Aventura",
+      "precio": 390.0,
+      "cupos": 12,
+      "imagen": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Desierto, oasis y costa en una escapada inolvidable.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Ica",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Desierto, oasis y costa en una escapada inolvidable."
+      ]
+    },
+    {
+      "id": "DST-009",
+      "nombre": "Kuélap",
+      "ubicacion": "Amazonas, Perú",
+      "categoria": "Arqueológico",
+      "precio": 680.0,
+      "cupos": 0,
+      "imagen": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Visita la monumental fortaleza preincaica de los Chachapoya.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 1,
+      "noches": 0,
+      "region": "Amazon?a",
+      "descuento": 0,
+      "destacado": false,
+      "itinerario": [
+        "D?a 1: Visita la monumental fortaleza preincaica de los Chachapoya."
+      ]
+    },
+    {
+      "id": "DST-010",
+      "nombre": "Cusco Esencial: Valle Sagrado y Machu Picchu",
+      "ubicacion": "Cusco, Per?",
+      "categoria": "Arqueol?gico",
+      "precio": 1890.0,
+      "cupos": 10,
+      "imagen": "https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Una ruta entre mercados andinos, terrazas incas y la ciudadela de Machu Picchu.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Circuito",
+      "dias": 5,
+      "noches": 4,
+      "region": "Cusco",
+      "descuento": 12,
+      "destacado": true,
+      "itinerario": [
+        "Llegada a Cusco y paseo por el centro hist?rico.",
+        "Visita a sitios arqueol?gicos cercanos.",
+        "Recorrido por el Valle Sagrado y sus mercados.",
+        "Viaje en tren y visita guiada a Machu Picchu.",
+        "Ma?ana libre y traslado de salida."
+      ]
+    },
+    {
+      "id": "DST-011",
+      "nombre": "Arequipa y el Ca??n del Colca",
+      "ubicacion": "Arequipa, Per?",
+      "categoria": "Aventura",
+      "precio": 980.0,
+      "cupos": 8,
+      "imagen": "https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Pueblos de sillar, paisajes volc?nicos y miradores sobre el ca??n.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Circuito",
+      "dias": 3,
+      "noches": 2,
+      "region": "Arequipa",
+      "descuento": 10,
+      "destacado": true,
+      "itinerario": [
+        "Descubre el centro hist?rico de sillar.",
+        "Viaja al valle del Colca y visita sus pueblos.",
+        "Observa el vuelo del c?ndor y regresa a Arequipa."
+      ]
+    },
+    {
+      "id": "DST-012",
+      "nombre": "Ica: Paracas, Huacachina y Nazca",
+      "ubicacion": "Ica, Per?",
+      "categoria": "Aventura",
+      "precio": 1090.0,
+      "cupos": 12,
+      "imagen": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Combina navegaci?n costera, dunas doradas y el legado de Nazca.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Circuito",
+      "dias": 3,
+      "noches": 2,
+      "region": "Ica",
+      "descuento": 15,
+      "destacado": true,
+      "itinerario": [
+        "Navega frente a la Reserva de Paracas.",
+        "Recorre Huacachina y las dunas del desierto.",
+        "Visita los alrededores de Nazca y retorna a Ica."
+      ]
+    },
+    {
+      "id": "DST-013",
+      "nombre": "Puno: Islas y Cultura del Titicaca",
+      "ubicacion": "Puno, Per?",
+      "categoria": "Cultural",
+      "precio": 690.0,
+      "cupos": 10,
+      "imagen": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Comparte tradiciones locales y navega por las aguas del Titicaca.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Circuito",
+      "dias": 2,
+      "noches": 1,
+      "region": "Puno",
+      "descuento": 8,
+      "destacado": false,
+      "itinerario": [
+        "Navega por el Titicaca y conoce una isla flotante.",
+        "Comparte una actividad cultural y vuelve a Puno."
+      ]
+    },
+    {
+      "id": "DST-014",
+      "nombre": "Lima de Sabores y Patrimonio",
+      "ubicacion": "Lima, Per?",
+      "categoria": "Gastron?mico",
+      "precio": 450.0,
+      "cupos": 15,
+      "imagen": "https://images.unsplash.com/photo-1531968455001-5c5272a41129?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Un paseo urbano con arquitectura hist?rica y sabores representativos de Lima.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Tour",
+      "dias": 2,
+      "noches": 1,
+      "region": "Lima",
+      "descuento": 10,
+      "destacado": true,
+      "itinerario": [
+        "Recorre plazas y casonas del centro hist?rico.",
+        "Disfruta una experiencia gastron?mica y paseo por la costa."
+      ]
+    },
+    {
+      "id": "DST-015",
+      "nombre": "Amazon?a: Tambopata en Familia",
+      "ubicacion": "Puerto Maldonado, Per?",
+      "categoria": "Naturaleza",
+      "precio": 1590.0,
+      "cupos": 6,
+      "imagen": "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Explora la selva con caminatas guiadas, navegaci?n tranquila y observaci?n de fauna.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Circuito",
+      "dias": 4,
+      "noches": 3,
+      "region": "Amazon?a",
+      "descuento": 12,
+      "destacado": true,
+      "itinerario": [
+        "Llega a Puerto Maldonado y navega al alojamiento.",
+        "Caminata guiada para descubrir flora y fauna.",
+        "Explora una cocha y observa aves con un gu?a.",
+        "Regreso a Puerto Maldonado y traslado de salida."
+      ]
+    },
+    {
+      "id": "DST-016",
+      "nombre": "Ruta Sur: Arequipa, Colca y Puno",
+      "ubicacion": "Arequipa, Per?",
+      "categoria": "Cultural",
+      "precio": 1890.0,
+      "cupos": 8,
+      "imagen": "https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "Conecta la ciudad blanca, los paisajes del Colca y las comunidades del altiplano.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Circuito",
+      "dias": 5,
+      "noches": 4,
+      "region": "Arequipa",
+      "descuento": 10,
+      "destacado": false,
+      "itinerario": [
+        "Recorre el centro monumental de Arequipa.",
+        "Viaja al valle del Colca con paradas panor?micas.",
+        "Visita miradores y pueblos del Colca.",
+        "Contin?a hacia Puno y conoce el altiplano.",
+        "Navega por el Titicaca antes de finalizar la ruta."
+      ]
+    },
+    {
+      "id": "DST-017",
+      "nombre": "Escapada por la Costa Peruana",
+      "ubicacion": "Ica, Per?",
+      "categoria": "Playa",
+      "precio": 890.0,
+      "cupos": 12,
+      "imagen": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85",
+      "descripcion": "D?as de costa y desierto con tiempo para disfrutar cada parada a tu ritmo.",
+      "creado_en": "2026-11-30T16:52:45",
+      "tipo": "Circuito",
+      "dias": 3,
+      "noches": 2,
+      "region": "Ica",
+      "descuento": 10,
+      "destacado": false,
+      "itinerario": [
+        "Paseo por la costa y tiempo para disfrutar el litoral.",
+        "Explora un oasis y las dunas con gu?a local.",
+        "Ma?ana libre y retorno a la ciudad de salida."
+      ]
+    }
+  ],
+  "reservas": [],
+  "lista_espera": [],
+  "contadores": {
+    "cliente": 0,
+    "destino": 17,
+    "reserva": 0,
+    "solicitud": 0,
+    "llegada": 0
+  },
+  "actualizado_en": "2026-11-30T16:52:45"
+}
